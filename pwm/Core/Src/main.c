@@ -103,7 +103,7 @@ HAL_TIM_PWM_Start(&htim3,TIM_CHANNEL_1);
 		for(int i=0;i<99;i++){
 		__HAL_TIM_SET_COMPARE(&htim3,TIM_CHANNEL_1,i);
 			int b=i*5;
-					__HAL_TIM_SET_COMPARE(&htim2,TIM_CHANNEL_1,b/2);
+					__HAL_TIM_SET_COMPARE(&htim2,TIM_CHANNEL_1,50+i*2);
 			HAL_Delay(10);
 		}
 		
@@ -114,7 +114,7 @@ HAL_TIM_PWM_Start(&htim3,TIM_CHANNEL_1);
 		for(int i=99;i>=0;i--){
 		__HAL_TIM_SET_COMPARE(&htim3,TIM_CHANNEL_1,i);
 			int b=i*5;
-						__HAL_TIM_SET_COMPARE(&htim2,TIM_CHANNEL_1,b/2);
+						__HAL_TIM_SET_COMPARE(&htim2,TIM_CHANNEL_1,50+i*2);
 			HAL_Delay(10);
 
 		}
