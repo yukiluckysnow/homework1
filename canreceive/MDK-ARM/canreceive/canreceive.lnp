@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"canreceive\startup_stm32f103xb.o"
+"canreceive\main.o"
+"canreceive\stm32f1xx_it.o"
+"canreceive\stm32f1xx_hal_msp.o"
+"canreceive\stm32f1xx_hal_gpio_ex.o"
+"canreceive\stm32f1xx_hal_can.o"
+"canreceive\stm32f1xx_hal.o"
+"canreceive\stm32f1xx_hal_rcc.o"
+"canreceive\stm32f1xx_hal_rcc_ex.o"
+"canreceive\stm32f1xx_hal_gpio.o"
+"canreceive\stm32f1xx_hal_dma.o"
+"canreceive\stm32f1xx_hal_cortex.o"
+"canreceive\stm32f1xx_hal_pwr.o"
+"canreceive\stm32f1xx_hal_flash.o"
+"canreceive\stm32f1xx_hal_flash_ex.o"
+"canreceive\stm32f1xx_hal_exti.o"
+"canreceive\system_stm32f1xx.o"
+--strict --scatter "canreceive\canreceive.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "canreceive.map" -o canreceive\canreceive.axf

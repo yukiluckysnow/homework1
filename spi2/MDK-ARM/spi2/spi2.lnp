@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"spi2\startup_stm32f103xb.o"
+"spi2\main.o"
+"spi2\stm32f1xx_it.o"
+"spi2\stm32f1xx_hal_msp.o"
+"spi2\stm32f1xx_hal_gpio_ex.o"
+"spi2\stm32f1xx_hal_spi.o"
+"spi2\stm32f1xx_hal.o"
+"spi2\stm32f1xx_hal_rcc.o"
+"spi2\stm32f1xx_hal_rcc_ex.o"
+"spi2\stm32f1xx_hal_gpio.o"
+"spi2\stm32f1xx_hal_dma.o"
+"spi2\stm32f1xx_hal_cortex.o"
+"spi2\stm32f1xx_hal_pwr.o"
+"spi2\stm32f1xx_hal_flash.o"
+"spi2\stm32f1xx_hal_flash_ex.o"
+"spi2\stm32f1xx_hal_exti.o"
+"spi2\stm32f1xx_hal_uart.o"
+"spi2\system_stm32f1xx.o"
+--strict --scatter "spi2\spi2.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "spi2.map" -o spi2\spi2.axf
